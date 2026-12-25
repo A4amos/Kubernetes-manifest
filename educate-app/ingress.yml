@@ -18,22 +18,22 @@
 #                   number: 80
 
 
-apiVersion: networking.k8s.io/v1
-kind: Ingress
-metadata:
-  name: edu-ingress
-  annotations:
-    traefik.ingress.kubernetes.io/router.entrypoints: web
-spec:
-  ingressClassName: traefik
-  rules:
-    - host: edu.neaonim.online
-      http:
-        paths:
-          - path: /
-            pathType: Prefix
-            backend:
-              service:
-                name: edu-service
-                port:
-                  number: 80
+# apiVersion: networking.k8s.io/v1
+# kind: Ingress
+# metadata:
+#   name: edu-ingress
+#   annotations:
+#     traefik.ingress.kubernetes.io/router.entrypoints: web
+# spec:
+#   ingressClassName: traefik
+#   rules:
+#     - host: edu.neaonim.online
+#       http:
+#         paths:
+#           - path: /
+#             pathType: Prefix
+#             backend:
+#               service:
+#                 name: edu-service
+#                 port:
+#                   number: 80
